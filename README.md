@@ -75,6 +75,14 @@ All required:
 
 Stages and their checks: [docs/plan.md](docs/plan.md). Design and open questions: [docs/design.md](docs/design.md).
 
+### Versioning
+
+Plain, whole-number releases (`v1`, `v2`, ...), the same scheme [MW32011NCP's own netcode-security
+component](https://github.com/k8se10/MW32011NCP/blob/main/security/PATCHNOTES.md) uses — not semantic versioning,
+and independent of any host project's own version number (no `-x64`-style suffix, no tie to a reference
+integration's release). Each number is this SDK's own, standing on its own even though MW32011NCP is the first
+real host to use it.
+
 ## 🔗 Relationship to MW32011NCP
 
 [**MW32011NCP**](https://github.com/k8se10/MW32011NCP), the community patch layer for Call of Duty: Modern Warfare 3
