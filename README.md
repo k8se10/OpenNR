@@ -73,7 +73,7 @@ All required:
 4. Public training code, training data we are allowed to share, and public weights.
 5. A stable C API, documentation and the first tagged release.
 
-Details, limits and open questions: [docs/design.md](docs/design.md).
+Stages and their checks: [docs/plan.md](docs/plan.md). Design and open questions: [docs/design.md](docs/design.md).
 
 ## 🔗 Relationship to MW32011NCP
 
