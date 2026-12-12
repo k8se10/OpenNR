@@ -1,0 +1,13 @@
+build/
+out/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.log
+
+# Training data, captures and weights are never committed by accident.
+data/
+captures/
+weights/
